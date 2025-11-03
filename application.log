@@ -1,0 +1,10 @@
+Line 1 | 2023-10-15 10:00:01 INFO: Application started successfully.
+Line 2 | 2023-10-15 10:00:05 WARNING: Deprecated feature X is being used.
+Line 3 | 2023-10-15 10:01:10 ERROR: Failed to connect to database 'prod_db'. Timeout.
+Line 4 | 2023-10-15 10:02:20 INFO: User 'alice' logged in.
+Line 5 | 2023-10-15 10:03:00 ERROR: NullPointerException in module 'auth_service'.
+Line 6 | 2023-10-15 10:04:05 INFO: Processing batch job 123.
+Line 7 | 2023-10-15 10:05:15 WARNING: Low memory available on server Y.
+Line 8 | 2023-10-15 10:06:25 ERROR: Disk full on system C. Write failed.
+Line 9 | 2023-10-15 10:07:30 INFO: System heartbeat successful.
+Line 10 | 2023-10-15 10:00:01 INFO: Application started successfully.
